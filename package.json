@@ -1,0 +1,32 @@
+{
+  "name": "create-agent-company",
+  "version": "0.1.1",
+  "description": "Scaffold a minimal repo for running work with Claude Code sessions and sub-agents: CLAUDE.md, ops state files, builder rules and an operate skill.",
+  "bin": {
+    "create-agent-company": "bin/index.js"
+  },
+  "files": [
+    "bin",
+    "templates",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test tests/"
+  },
+  "keywords": [
+    "claude-code",
+    "claude-md",
+    "scaffold",
+    "create",
+    "ai-agents",
+    "sub-agents",
+    "agent-workflow"
+  ],
+  "author": "Keencrest",
+  "license": "MIT",
+  "homepage": "https://buy.polar.sh/polar_cl_90BhuJ3acndS7YRysvVGlRVyAXRxVmzdemQ8I3DRS5u",
+  "engines": {
+    "node": ">=18"
+  }
+}
